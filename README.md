@@ -1,4 +1,6 @@
-# C++ and ROS2 Learning Journey
+# C++ and ROS2 
+My ADAS / ROS 2 training repository
+Learning Journey
 Learning c++ and ROS2 from scratch, aiming for an ADAS camera-perception internship.
 
 ## Progress
